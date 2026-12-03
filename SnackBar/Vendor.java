@@ -14,6 +14,7 @@ public class Vendor
   private int price;
   private int deposit;
   private int change;
+  private static double totalSales = 0;
 
   //  Constructor
   //  Parameters:
@@ -81,6 +82,7 @@ public class Vendor
       stock--;
       change = deposit-this.price;
       deposit = 0;
+      totalSales += price / 100.0;
       return true;
     } else{
       change = deposit;
@@ -100,5 +102,12 @@ public class Vendor
     int newChange = change;
     change = 0;
     return newChange;
+  }
+
+    public static double getTotalSales()
+  {
+    double temp = totalSales;
+    totalSales = 0;
+    return temp;
   }
 }

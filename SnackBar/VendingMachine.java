@@ -74,6 +74,11 @@ public class VendingMachine extends JPanel
     repaint();
   }
 
+  public static double getTotalSales()
+{
+  return Vendor.getTotalSales();
+}
+
   public void actionPerformed(ActionEvent e)
   {
     JButton b = (JButton)e.getSource();
