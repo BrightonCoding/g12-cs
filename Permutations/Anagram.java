@@ -11,7 +11,7 @@ public class Anagram {
 
     public static void main(String[] args) {
         readFile("Permutations/WordList.txt");
-        StringBuffer anagram = new StringBuffer("tca");
+        StringBuffer anagram = new StringBuffer("retains");
         permutations(anagram, anagram.length());
     }
 
