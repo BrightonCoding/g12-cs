@@ -3,6 +3,13 @@
   "configurations": [
     {
       "type": "java",
+      "name": "Benchmarks",
+      "request": "launch",
+      "mainClass": "Sorting.Benchmarks",
+      "projectName": "g12-cs_4120ac6c"
+    },
+    {
+      "type": "java",
       "name": "UseNameList",
       "request": "launch",
       "mainClass": "Namelist.UseNameList",
